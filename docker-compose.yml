@@ -41,6 +41,11 @@ services:
       WP_SITE_kunde-c_USER: ${WP_SITE_kunde-c_USER:-}
       WP_SITE_kunde-c_APP_PASSWORD: ${WP_SITE_kunde-c_APP_PASSWORD:-}
       WP_SITE_kunde-c_LABEL: ${WP_SITE_kunde-c_LABEL:-}
+      # Staging-Kopie (WPTC) von kunde-c: gleiche Datenbank, daher standardmässig dasselbe Anwendungspasswort
+      WP_SITE_staging_URL: ${WP_SITE_staging_URL:-}
+      WP_SITE_staging_USER: ${WP_SITE_staging_USER:-}
+      WP_SITE_staging_APP_PASSWORD: ${WP_SITE_staging_APP_PASSWORD:-${WP_SITE_kunde-c_APP_PASSWORD:-}}
+      WP_SITE_staging_LABEL: ${WP_SITE_staging_LABEL:-}
       WP_SITE_MAINWP_URL: ${WP_SITE_MAINWP_URL:-}
       WP_SITE_MAINWP_USER: ${WP_SITE_MAINWP_USER:-}
       WP_SITE_MAINWP_APP_PASSWORD: ${WP_SITE_MAINWP_APP_PASSWORD:-}
