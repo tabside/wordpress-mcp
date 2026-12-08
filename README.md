@@ -181,7 +181,7 @@ location ~ ^(/wordpress(/|$)|/\.well-known/(oauth-authorization-server|openid-co
 | --- | --- | --- |
 | `PUBLIC_BASE_URL` | – | Öffentliche URL, z.B. `https://wordpress-mcp.example.com` |
 | `GATEWAY_USERS` | – | `name=<hash>`, kommagetrennt (`wordpressmcp hash-password`) |
-| `WP_SITES` | leer | JSON-Liste der Seiten, siehe unten. Leer startet das Gateway trotzdem (Warnung im Log). Alternativ `WP_SITES_FILE` (Pfad, z.B. Docker-Secret) oder pro Seite `WP_SITE_<KEY>_URL`, `_APP_PASSWORD` (bzw. `_APP_PASSWORD_FILE`), `_USER`, `_LABEL`, `_REST_URL` |
+| `WP_SITES` | leer | JSON-Liste der Seiten, siehe unten. Leer startet das Gateway trotzdem (Warnung im Log). Alternativ `WP_SITES_FILE` (Pfad zur JSON-Datei, empfohlen; Verzeichnis per `WP_SITES_DIR` nach `/run/wp-sites` gemountet) oder pro Seite `WP_SITE_<KEY>_URL`, `_APP_PASSWORD` (bzw. `_APP_PASSWORD_FILE`), `_USER`, `_LABEL`, `_REST_URL` |
 | `SERVICE_NAME` | `WordPress MCP` | Name auf Login- und Kontoseite |
 | `ACCESS_TOKEN_TTL` / `REFRESH_TOKEN_TTL` | 3600 / 2592000 | Gültigkeit in Sekunden |
 | `TOOL_CALLS_PER_MINUTE` | 120 | pro Benutzer |
